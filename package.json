@@ -1,0 +1,18 @@
+{
+  "name": "naiwa-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "像真人一样玩「合成大奶娃」(https://zymusic.top/naiwa/)：贪心决策 + 拟人鼠标/键盘操作，零依赖。",
+  "engines": {
+    "node": ">=22.4.0"
+  },
+  "scripts": {
+    "play": "node src/bot.js",
+    "play:headless": "node src/bot.js --headless --mute",
+    "bench": "node tools/bench.js --games 50",
+    "bench:random": "node tools/bench.js --games 50 --strategy random",
+    "diag": "node tools/diag_landing.js --cases 80",
+    "human": "node src/human.js"
+  }
+}

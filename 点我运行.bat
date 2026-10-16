@@ -1,0 +1,1 @@
+node src/bot.js --submit --error 0 --break 0

@@ -1,0 +1,19 @@
+# ---- 浏览器配置目录 ----
+# 首次运行时自动创建（见 src/browser.js），里面是一整套独立的 Chrome 用户数据：
+# Cookie、登录态、缓存、崩溃报告。只属于本机，绝对不要提交。
+.chrome-profile/
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- 运行产物 ----
+*.log
+
+# ---- 编辑器与系统 ----
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini

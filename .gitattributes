@@ -1,0 +1,8 @@
+# 仓库内统一存 LF，检出时按平台还原成 CRLF/LF。
+* text=auto
+
+# ---- 启动脚本必须逐字节保留 ----
+# `点我运行.bat` 是给中文 Windows 控制台用的；用 `-text` 关掉一切换行符转换，
+# 避免 CRLF 被改写成 LF 之后 goto / label 的行为发生变化。
+*.bat -text
+*.cmd -text
