@@ -1,5 +1,5 @@
 /* ============================================================
- *  bot.js — 让机器人像真人一样玩 https://zymusic.top/naiwa/
+ *  bot.js — 让机器人像真人一样玩 https://yhsome.github.io/BigNaiWa/v1/
  *
  *  职责分工很干净：
  *    greedy.js  决定「投哪儿」   —— 贪心：看哪能合、哪块地方低
@@ -24,7 +24,7 @@ import { chooseDrop, makeCfg, GEO } from './greedy.js';
 import { Human, makeHumanCfg } from './human.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const DEFAULT_URL = 'https://zymusic.top/naiwa/';
+const DEFAULT_URL = 'https://yhsome.github.io/BigNaiWa/v1/';
 
 /* =========================================================
  *  参数

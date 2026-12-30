@@ -1,6 +1,6 @@
 # naiwa-bot · 让机器人像真人一样玩「合成大奶娃」
 
-一个**零依赖**的小程序：打开 [https://zymusic.top/naiwa/](https://zymusic.top/naiwa/)，用**真实的鼠标和键盘事件**
+一个**零依赖**的小程序：打开 [https://yhsome.github.io/BigNaiWa/v1/](https://yhsome.github.io/BigNaiWa/v1/)，用**真实的鼠标和键盘事件**
 一局一局地玩下去 —— 瞄准会画弧线、手会抖、会愣一下才动手、偶尔瞄偏、偶尔走神，
 但每一投都经过贪心推演：先算这颗会滚到哪，再算能连合成什么，最后挑一个
 「分最多、堆最低、表面最平」的位置投下去。

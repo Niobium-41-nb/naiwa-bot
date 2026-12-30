@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "像真人一样玩「合成大奶娃」(https://zymusic.top/naiwa/)：贪心决策 + 拟人鼠标/键盘操作，零依赖。",
+  "description": "像真人一样玩「合成大奶娃」(https://yhsome.github.io/BigNaiWa/v1/)：贪心决策 + 拟人鼠标/键盘操作，零依赖。",
   "engines": {
     "node": ">=22.4.0"
   },
