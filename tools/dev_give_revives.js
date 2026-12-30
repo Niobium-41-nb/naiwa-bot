@@ -14,7 +14,7 @@ const n = Number(process.argv[3] || 3);
 if (!port) { console.error('用法：node tools/dev_give_revives.js <端口> [枚数]'); process.exit(1); }
 
 const list = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
-const page = list.find((t) => t.type === 'page' && /naiwa/.test(t.url)) || list.find((t) => t.type === 'page');
+const page = list.find((t) => t.type === 'page' && t.url.includes('/BigNaiWa/v1')) || list.find((t) => t.type === 'page');
 if (!page) { console.error('找不到游戏页面'); process.exit(1); }
 
 const ws = new WebSocket(page.webSocketDebuggerUrl);

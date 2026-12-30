@@ -282,7 +282,8 @@ async function main() {
 
   try {
     console.log(`调试端口：${port}`);
-    const att = await attachToPage(port, (t) => /\/naiwa/.test(t.url), 30000);
+    const targetPath = new URL(args.url).pathname.replace(/\/+$/, '');
+    const att = await attachToPage(port, (t) => t.url.includes(targetPath), 30000);
     cdp = att.cdp;
     input = new Input(cdp);
     console.log('接管标签页：' + (att.target.url || '(空白页)'));
@@ -292,7 +293,7 @@ async function main() {
 
     /* ---------- 导航到游戏并等它就绪 ---------- */
     const current = await cdp.eval('location.href');
-    if (!current || !current.startsWith('http') || !current.includes('/naiwa')) {
+    if (!current || !current.startsWith('http') || !current.includes(targetPath)) {
       console.log('导航到 ' + args.url);
       await cdp.send('Page.navigate', { url: args.url });
     } else if (current !== args.url) {
